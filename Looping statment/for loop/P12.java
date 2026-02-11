@@ -1,0 +1,10 @@
+class P12{
+   public static void main(String[]args)
+{
+   int a=2;
+   for( ; ; ){
+     System.out.println(a);
+     a*=2;
+}
+}
+}
